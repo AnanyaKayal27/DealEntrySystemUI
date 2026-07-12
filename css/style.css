@@ -1,0 +1,949 @@
+/* ==========================================================
+   GOOGLE FONT
+========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================================
+   RESET
+========================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    width:100%;
+    height:100%;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    overflow:hidden;
+    background:#edf3fb;
+}
+
+/* ==========================================================
+   BACKGROUND
+========================================================== */
+
+.background{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    repeating-linear-gradient(
+        135deg,
+        #ffffff 0px,
+        #ffffff 72px,
+        #edf3fb 72px,
+        #edf3fb 144px
+    );
+
+}
+
+/* ==========================================================
+   CARD
+========================================================== */
+
+.card{
+
+    width:1320px;
+    height:760px;
+
+    background:#ffffff;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    display:flex;
+    flex-direction:column;
+
+    box-shadow:
+    0 18px 50px rgba(20,55,120,.12);
+
+}
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+header{
+
+    height:95px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 42px;
+
+}
+
+/* ==========================================================
+   LEFT LOGO
+========================================================== */
+
+.left-logo{
+
+    width:280px;
+
+}
+
+.left-logo img{
+
+    width:195px;
+
+    display:block;
+
+}
+
+/* ==========================================================
+   TITLE
+========================================================== */
+
+.title{
+
+    flex:1;
+
+    text-align:center;
+
+}
+
+.title h1{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    color:#2356bf;
+
+    letter-spacing:-.4px;
+
+}
+
+.title p{
+
+    margin-top:10px;
+
+    font-size:15px;
+
+    color:#6b7995;
+
+    font-weight:400;
+
+}
+
+/* ==========================================================
+   RIGHT LOGO
+========================================================== */
+
+.right-logo{
+
+    width:280px;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+}
+
+.right-logo img{
+
+    width:84px;
+
+}
+
+/* ==========================================================
+   DIVIDER
+========================================================== */
+
+.header-divider{
+
+    width:100%;
+    height:1px;
+
+    background:#dfe8f7;
+
+}
+
+/* ==========================================================
+   CONTENT
+========================================================== */
+
+.content{
+
+    flex:1;
+
+    display:grid;
+
+    grid-template-columns:44% 56%;
+
+}
+
+/* ==========================================================
+   LOGIN
+========================================================== */
+
+.login{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:flex-start;
+
+    padding-left:82px;
+
+    padding-right:20px;
+
+}
+
+.login h2{
+
+    font-size:54px;
+
+    color:#2457bf;
+
+    font-weight:700;
+
+    margin-bottom:34px;
+
+}
+
+/* ==========================================================
+   FORM
+========================================================== */
+
+form{
+
+    width:420px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:0;
+
+}
+
+/* ==========================================================
+   INPUTS
+========================================================== */
+
+.input-box{
+
+    width:100%;
+    height:60px;
+
+    background:#fff;
+
+    border:2px solid #dce5f6;
+
+    border-radius:16px;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 18px;
+
+    margin-bottom:18px;
+
+    transition:.25s;
+
+}
+
+.input-box:focus-within{
+
+    border-color:#2f63ea;
+
+    box-shadow:
+    0 0 0 4px rgba(47,99,234,.08);
+
+}
+
+.input-box i{
+
+    font-size:19px;
+
+    color:#64728d;
+
+}
+
+.input-box input{
+
+    flex:1;
+
+    height:100%;
+
+    margin-left:15px;
+
+    border:none;
+
+    outline:none;
+
+    background:none;
+
+    font-size:16px;
+
+    color:#344256;
+
+    font-family:inherit;
+
+}
+
+.input-box input::placeholder{
+
+    color:#8d97ac;
+
+}
+
+.toggle{
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.toggle:hover{
+
+    color:#2f63ea;
+
+}
+
+/* ==========================================================
+   OPTIONS
+========================================================== */
+
+.options{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:8px;
+
+    margin-bottom:32px;
+
+}
+
+.options label{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:#64728d;
+
+    font-size:15px;
+
+}
+
+.options input{
+
+    width:17px;
+    height:17px;
+
+    accent-color:#2f63ea;
+
+}
+
+.options a{
+
+    text-decoration:none;
+
+    color:#2f63ea;
+
+    font-size:15px;
+
+    font-weight:500;
+
+}
+
+.options a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ==========================================================
+   DIVIDER
+========================================================== */
+
+.divider{
+
+    display:flex;
+
+    align-items:center;
+
+    margin-bottom:28px;
+
+}
+
+.divider div{
+
+    flex:1;
+
+    height:1px;
+
+    background:#dce5f6;
+
+}
+
+.divider span{
+
+    margin:0 18px;
+
+    font-size:14px;
+
+    color:#8793aa;
+
+}
+
+/* ==========================================================
+   SIGN IN BUTTON
+========================================================== */
+
+.signin{
+
+    width:100%;
+    height:60px;
+
+    border:none;
+    outline:none;
+
+    border-radius:16px;
+
+    background:linear-gradient(
+        180deg,
+        #2f66ea 0%,
+        #1f56d8 100%
+    );
+
+    color:#fff;
+
+    font-size:20px;
+    font-weight:600;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+
+    cursor:pointer;
+
+    transition:.3s ease;
+
+    box-shadow:
+    0 10px 24px rgba(39,94,221,.28);
+
+}
+
+.signin:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+    0 18px 34px rgba(39,94,221,.34);
+
+}
+
+.signin:active{
+
+    transform:translateY(0);
+
+}
+
+.signin i{
+
+    font-size:24px;
+
+}
+
+/* ==========================================================
+   MICROSOFT BUTTON
+========================================================== */
+
+.microsoft{
+
+    width:100%;
+    height:58px;
+
+    margin-top:18px;
+
+    background:#fff;
+
+    border:2px solid #dce5f6;
+
+    border-radius:16px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:16px;
+
+    font-size:18px;
+    font-weight:500;
+
+    color:#344256;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.microsoft:hover{
+
+    border-color:#2f66ea;
+
+    box-shadow:
+    0 10px 22px rgba(0,0,0,.06);
+
+}
+
+/* ==========================================================
+   WINDOWS LOGO
+========================================================== */
+
+.windows{
+
+    width:20px;
+    height:20px;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:2px;
+
+}
+
+.windows span{
+
+    display:block;
+
+}
+
+.windows span:nth-child(1){
+
+    background:#f25022;
+
+}
+
+.windows span:nth-child(2){
+
+    background:#7fba00;
+
+}
+
+.windows span:nth-child(3){
+
+    background:#00a4ef;
+
+}
+
+.windows span:nth-child(4){
+
+    background:#ffb900;
+
+}
+
+/* ==========================================================
+   COPYRIGHT
+========================================================== */
+
+.copyright{
+
+    margin-top:26px;
+
+    font-size:13px;
+
+    color:#8b96a9;
+
+}
+
+/* ==========================================================
+   RIGHT PANEL
+========================================================== */
+
+/* .right{
+
+    position:relative;
+
+    overflow:hidden;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+        180deg,
+        #ffffff,
+        #fbfdff
+    );
+
+} */
+
+.right{
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+}
+/* ==========================================================
+   BLOB
+========================================================== */
+
+/* .blob{
+
+    position:absolute;
+
+    width:820px;
+
+    left:30px;
+
+    top:15px;
+
+    opacity:0.65;
+
+    z-index:0;
+
+    animation: blobMove 15s ease-in-out infinite alternate;
+} */
+
+.blob{
+
+    position:absolute;
+
+    width:850px;
+
+    left:45px;
+
+    top:10px;
+
+    opacity:0.62;
+
+    z-index:0;
+
+    animation: blobMove 15s ease-in-out infinite alternate;
+
+}
+/* ==========================================================
+   ILLUSTRATION
+========================================================== */
+
+/* .illustration{
+
+    position:relative;
+
+    width:760px;
+
+    z-index:5;
+
+    animation:float 6s ease-in-out infinite;
+
+} */
+
+.illustration{
+
+    position:relative;
+
+    width:720px;
+
+    z-index:5;
+
+    animation: float 5s ease-in-out infinite;
+
+}
+
+/* ==========================================================
+   DECORATION DOTS
+========================================================== */
+
+.dots{
+
+    position:absolute;
+
+    width:120px;
+    height:120px;
+
+    background-image:radial-gradient(
+        #8bb6ff 1.6px,
+        transparent 1.6px
+    );
+
+    background-size:16px 16px;
+
+    opacity:.55;
+
+    z-index:2;
+
+}
+
+.dots-top{
+
+    top:65px;
+
+    right:110px;
+
+}
+
+.dots-bottom{
+
+    bottom:70px;
+
+    left:80px;
+
+}
+
+/* ==========================================================
+   ANIMATIONS
+========================================================== */
+
+@keyframes float {
+
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+
+}
+
+@keyframes blobMove {
+
+    0% {
+        transform: translate(0,0) scale(1);
+    }
+
+    25% {
+        transform: translate(20px,-10px) scale(1.03);
+    }
+
+    50% {
+        transform: translate(8px,18px) scale(.98);
+    }
+
+    75% {
+        transform: translate(-16px,8px) scale(1.02);
+    }
+
+    100% {
+        transform: translate(0,0) scale(1);
+    }
+
+}
+
+/* ==========================================================
+   CARD GLOW
+========================================================== */
+
+.card{
+
+    position:relative;
+
+}
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:30px;
+
+    pointer-events:none;
+
+    box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.8);
+
+}
+
+/* ==========================================================
+   RIGHT SIDE LIGHT
+========================================================== */
+
+.right::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:760px;
+    height:760px;
+
+    border-radius:50%;
+
+    background:radial-gradient(
+        circle,
+        rgba(120,170,255,.22) 0%,
+        rgba(120,170,255,.12) 35%,
+        rgba(120,170,255,.05) 55%,
+        transparent 80%
+    );
+
+    filter: blur(35px);
+
+    left:140px;
+
+    top:-40px;
+
+    z-index:0;
+
+}
+
+/* ==========================================================
+   INPUT HOVER
+========================================================== */
+
+.input-box:hover{
+
+    border-color:#b8cdf8;
+
+}
+
+/* ==========================================================
+   BUTTON TRANSITIONS
+========================================================== */
+
+button{
+
+    transition:
+    transform .25s,
+    box-shadow .25s,
+    border-color .25s;
+
+    font-family:inherit;
+
+}
+
+button:active{
+
+    transform:scale(.985);
+
+}
+
+/* ==========================================================
+   LOGOS
+========================================================== */
+
+.left-logo img{
+
+    width:220px;
+
+}
+
+.right-logo img{
+
+    width:95px;
+
+}
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+header{
+
+    padding:0 48px;
+
+}
+
+.title h1{
+
+    font-size:40px;
+
+}
+
+.title p{
+
+    font-size:15px;
+
+}
+
+/* ==========================================================
+   LOGIN
+========================================================== */
+
+.login{
+
+    padding-left:78px;
+    padding-top:20px;
+    padding-bottom:20px;
+}
+
+.login h2{
+
+    font-size:52px;
+
+}
+
+/* ==========================================================
+   SCROLLBAR
+========================================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#cad9f8;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#edf3fb;
+
+}
+
+/* ==========================================================
+   SELECTION
+========================================================== */
+
+::selection{
+
+    background:#2f66ea;
+    color:#fff;
+
+}

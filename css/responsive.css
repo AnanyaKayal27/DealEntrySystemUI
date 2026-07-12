@@ -1,0 +1,183 @@
+/* ==========================================================
+   LARGE LAPTOPS
+========================================================== */
+
+@media (max-width:1400px){
+
+.card{
+
+    width:95%;
+    height:92vh;
+
+}
+
+.left-logo img{
+
+    width:180px;
+
+}
+
+.right-logo img{
+
+    width:80px;
+
+}
+
+.illustration{
+
+    width:620px;
+
+}
+
+.blob{
+
+    width:650px;
+
+}
+
+}
+
+/* ==========================================================
+   LAPTOP
+========================================================== */
+
+@media (max-width:1200px){
+
+.content{
+
+    grid-template-columns:1fr;
+
+}
+
+.right{
+
+    display:none;
+
+}
+
+.card{
+
+    width:94%;
+    height:auto;
+
+}
+
+header{
+
+    padding:25px 40px;
+
+}
+
+.login{
+
+    padding:60px;
+
+    align-items:center;
+
+}
+
+form{
+
+    width:450px;
+
+}
+
+.copyright{
+
+    margin-bottom:40px;
+
+}
+
+}
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width:768px){
+
+header{
+
+    flex-direction:column;
+
+    height:auto;
+
+    gap:20px;
+
+    padding:30px;
+
+}
+
+.left-logo,
+.right-logo{
+
+    width:auto;
+
+}
+
+.title h1{
+
+    font-size:32px;
+
+}
+
+.title p{
+
+    font-size:14px;
+
+}
+
+.login{
+
+    padding:40px 25px;
+
+}
+
+.login h2{
+
+    font-size:44px;
+
+}
+
+form{
+
+    width:100%;
+
+}
+
+}
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width:480px){
+
+.title h1{
+
+    font-size:28px;
+
+}
+
+.login h2{
+
+    font-size:36px;
+
+}
+
+.input-box{
+
+    height:56px;
+
+}
+
+.signin,
+.microsoft{
+
+    height:56px;
+
+    font-size:17px;
+
+}
+
+}
